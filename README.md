@@ -15,3 +15,8 @@ In my free time: developing frontend tools and learning new technologies.
 > "Multifunctional lists for Angular" - [Read on Habr](https://habr.com/ru/articles/1045909) </br>
 > "We design a professional front-end for a messenger" - [Read on Medium](https://medium.com/@djonnyx/we-design-a-professional-front-end-for-a-messenger-c68030d1d73d) </br>
 
+___
+
+Занимаюсь хардкорной Frontend разработкой на современном стеке. Особое внимание уделяю UI/UX. Высокая экспертиза в нахождении узких мест в веб-приложениях. Сильная экспертиза в DevEx. Например в фреймворке Angular от Google нашел изъян в проектировании habr.com/ru/articles/1122396. Нашёл и структурно объяснил причины видимых дефектов и зависаний ленты Reddit при прокрутке habr.com/ru/articles/1122560. Создавал экспериментальные nextgen решения для построения интерфейсов habr.com/ru/articles/1077896. Находил ошибки крупных b2b и b2c российских компаний habr.com/ru/articles/1114884, habr.com/ru/articles/1110112 и habr.com/ru/articles/1107952. Занимался разработкой высокопроизводительных веб решений habr.com/ru/articles/1058678 и habr.com/ru/articles/1045454. Большая экспертиза в коммерческой разработке.
+
+Но даже с таким послужным списком я не могу уже почти 2 года найти работу в современной России!
